@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "pygen": {
+      "type": "stdio",
+      "command": "bash",
+      "args": ["scripts/mcp-pygen.sh"]
+    },
+    "snaplogic-platform": {
+      "type": "stdio",
+      "command": "bash",
+      "args": ["scripts/mcp-platform.sh"]
+    }
+  }
+}

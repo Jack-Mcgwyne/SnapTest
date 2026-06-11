@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Secrets
+.env
+
+# Claude Code local settings (personal "don't ask again" approvals, not shared)
+.claude/settings.local.json
+
+# Logs
+*.log
+logs/
+.procode-mode
